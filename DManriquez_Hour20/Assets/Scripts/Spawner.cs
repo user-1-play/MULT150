@@ -32,7 +32,7 @@ public class Spawner : MonoBehaviour
             }
             else
                 {
-                    temp = Instantiate(obstaclePrefab) as GameObject;
+                    temp = Instantiate(obstaclePrefab);
                 }
 
             UnityEngine.Vector3 position = temp.transform.position;

@@ -7,7 +7,7 @@ public class Collidable : MonoBehaviour
 {
     public GameManager manager;
     public float moveSpeed = 20f;
-    public float timeAmount = 1.5f;
+    public float timeAmount = -1.5f;
     // Start is called before the first frame update
     void Start()
     {

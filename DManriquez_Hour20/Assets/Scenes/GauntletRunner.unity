@@ -418,9 +418,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d321998a1d0764b21b3fc40f14a84e47, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  manager: {fileID: 0}
-  normalMat: {fileID: 0}
-  phasedMat: {fileID: 0}
+  manager: {fileID: 2046332018}
+  normalMat: {fileID: 2100000, guid: dc696444f7cf032469099617451faa61, type: 2}
+  phasedMat: {fileID: 2100000, guid: 67d24cf9019886246babf1a1b0ec936f, type: 2}
   bounds: 3
   strafeSpeed: 4
   phasedCoolDown: 2
@@ -853,7 +853,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 28ee0e26057e14cf2a7593422011ff08, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  ground: {fileID: 0}
+  ground: {fileID: 1915952637}
   gameTime: 10
 --- !u!4 &2046332019
 Transform:
@@ -882,3 +882,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a45ce94ad8ea341dfaa3445c454cd5e2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  powerupPrefab: {fileID: 3795406863226255150, guid: fe1203be44793433982b27c7f2713fcc, type: 3}
+  obstaclePrefab: {fileID: 6074354333132379020, guid: bf9e72c64e3c049dc9ad9f65798157f3, type: 3}
+  spawnCycle: 0.5
