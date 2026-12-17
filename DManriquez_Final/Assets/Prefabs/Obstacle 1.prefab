@@ -5707,7 +5707,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   manager: {fileID: 0}
   moveSpeed: 20
-  timeAmount: -1.5
+  timeAmount: -2
 --- !u!108 &-2966152686425779721
 Light:
   m_ObjectHideFlags: 0

@@ -16,7 +16,7 @@
         GAUNTLET RUNNER
         ================================================================
         1 - directional light (colour, intensity, etc)
-        modifications: color is a sahde of yellow. Intensity 2. Changed to a point light.
+        modifications: color is a shade of yellow. Intensity 2. Changed to a point light.
 
         2 - fog
         modifications: density 0.03 and color is a shade of light blue.
@@ -61,6 +61,11 @@
 
         GROUND
         modifications: material of ground was changed to an image of forest foliage. https://www.pexels.com/es-es/foto/seco-secar-rocas-textura-11255620/
+
+        UI SCENE
+        modifications: cutsom title, two buttons with an image of tree bark and color applied to create a transition from button selection to button pressed. Incorporated 2D audio source to the scene.
+        image source 1: https://www.pexels.com/es-es/foto/bosque-brumoso-con-altos-pinos-en-la-niebla-32933283/
+        image source 2: https://www.pexels.com/es-es/foto/madera-aspero-textura-de-madera-disparo-macro-9302065/
      
      */
 

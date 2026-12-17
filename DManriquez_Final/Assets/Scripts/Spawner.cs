@@ -9,11 +9,13 @@ public class Spawner : MonoBehaviour
 {
     public GameObject powerupPrefab;
     public GameObject obstaclePrefab;
+    public GameObject doughnutPrefab;
+    public GameObject oiiaCatPrefab;
     public float spawnCycle = .5f;
 
     GameManager manager;
     float elapsedTime;
-    bool spawnPowerup = true;
+   
     // Start is called before the first frame update
     void Start()
     {
@@ -27,15 +29,26 @@ public class Spawner : MonoBehaviour
         if(elapsedTime > spawnCycle)
         {
             GameObject temp;
-            if (spawnPowerup)
+            int randomSpawn = Random.Range(0, 100);
+            if (randomSpawn < 40)
             {
                 temp = Instantiate(powerupPrefab);
             }
-            else
+            else if(randomSpawn < 80)
                 {
                     temp = Instantiate(obstaclePrefab);
                 }
-
+            else if(randomSpawn < 90)
+                {
+                    temp = Instantiate(doughnutPrefab);
+                }
+            else
+                {
+                    temp = Instantiate(oiiaCatPrefab);
+                    Collidable catMovement = temp.GetComponent<Collidable>();
+                    catMovement.moveSpeed = 5f;
+                }
+    
             UnityEngine.Vector3 position = temp.transform.position;
             position.x = Random.Range(-3f, 3f);
             temp.transform.position = position;
@@ -44,7 +57,6 @@ public class Spawner : MonoBehaviour
             col.manager = manager;
 
             elapsedTime = 0;
-            spawnPowerup = !spawnPowerup;
         }
     }
 }
